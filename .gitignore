@@ -1,0 +1,77 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Uu]ser[Ss]ettings/
+
+# Unity caches
+[Bb]ee/
+[Bb]urstCache/
+[Ss]criptAssemblies/
+[Uu]IElements/
+[Ss]tateCache/
+[Ss]haderCache/
+
+# Rider/VS/IDE files
+.vs/
+.idea/
+*.suo
+*.user
+*.userprefs
+*.csproj
+*.pidb
+*.sln
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+
+# Visual Studio Code
+.vscode/
+
+# Crashlytics/Reports
+sysinfo.txt
+
+# Auto-generated meta for crash
+*.stackdump
+
+# OS generated files
+[Tt]humbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.DS_Store
+
+# Unity addressables build cache
+Assets/AddressableAssetsData/*
+!Assets/AddressableAssetsData/*.asset
+
+# ML-Agents training outputs
+Assets/results/
+results/
+Assets/ML-Agents/Timers/
+
+# Python virtual environments
+.venv/
+venv/
+ENV/
+
+# Local data and temp
+*.tmp
+*.temp
+
+# Unity Collaborate (optional if unused)
+.collab/
+
+# Ignore package cache but keep manifest
+Packages/PackageCache/
+!Packages/manifest.json
+!Packages/packages-lock.json
+
+# Logs
+*.log
